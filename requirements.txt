@@ -1,0 +1,4 @@
+# DGM-Hyperagents for OpenClaw
+# No external dependencies required beyond Python 3.9+ stdlib
+# Optional: openai package for direct API access (meta agent uses urllib by default)
+# openai>=1.0.0
